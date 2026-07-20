@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python virtual environments (if you create them)
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings and workspace files
+.vscode/
+
+# PyCharm / IntelliJ settings
+.idea/
+
+# OS background files
+.DS_Store
+Thumbs.db
